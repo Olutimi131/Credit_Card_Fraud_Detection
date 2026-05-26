@@ -24,3 +24,5 @@ Data Processing — Handled class imbalance and cleaned data
 Train/Test Split — Split data for training and evaluation
 Model Training — Trained classification model
 Evaluation — Measured accuracy on both training and testing data
+## Dataset
+Download from [Kaggle](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
